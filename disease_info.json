@@ -1,0 +1,172 @@
+{
+  "Tomato_Bacterial_spot": {
+    "vi_name": "Bệnh đốm vi khuẩn",
+    "common_name": "Đốm đen vi khuẩn trên lá cà chua",
+    "scientific_name": "Xanthomonas perforans / Xanthomonas vesicatoria",
+    "category": "Vi khuẩn",
+    "severity": "Trung bình - Cao",
+    "short_desc": "Các đốm nhỏ màu nâu sẫm đến đen, hơi lõm, thường kèm quầng vàng quanh mép đốm.",
+    "signs": [
+      "Xuất hiện nhiều đốm tròn nhỏ (1–3 mm) màu nâu sẫm hoặc đen, bề mặt hơi sũng nước khi trời ẩm.",
+      "Xung quanh vết bệnh thường có quầng vàng nhạt, vết nặng có thể khô rách thủng lỗ.",
+      "Bệnh lan nhanh sau mưa rào hoặc khi tưới phun mưa làm nước bắn từ lá này sang lá khác."
+    ],
+    "treatment_mechanical": "Cắt tỉa ngay các lá già, lá bị bệnh nặng cho vào túi kín tiêu hủy; tuyệt đối không làm việc trong vườn khi tán lá còn ướt sương để tránh lây lan cơ học.",
+    "treatment_biological": "Chuyển sang tưới nhỏ giọt vào gốc, bổ sung nấm đối kháng Trichoderma cho đất và dùng chế phẩm sinh học gốc Bacillus subtilis để tăng đề kháng.",
+    "treatment_chemical": "Phun luân phiên thuốc gốc đồng (Copper hydroxide, Copper oxychloride) kết hợp Mancozeb hoặc thuốc đặc trị vi khuẩn (Kasugamycin, Streptomycin nông nghiệp) theo đúng liều lượng khuyến cáo và đảm bảo thời gian cách ly.",
+    "prevention_specific": "Xử lý hạt giống bằng nước ấm 50°C trong 25 phút trước khi gieo, chọn cây giống sạch bệnh và luân canh tối thiểu 2 vụ với cây không thuộc họ Cà."
+  },
+  "Tomato_Early_blight": {
+    "vi_name": "Bệnh đốm vòng (Cháy lá sớm)",
+    "common_name": "Cháy lá sớm / Bệnh đốm vòng đồng tâm",
+    "scientific_name": "Alternaria solani",
+    "category": "Nấm",
+    "severity": "Cao",
+    "short_desc": "Đốm nâu sẫm có các vòng tròn đồng tâm hình bia bắn, bắt đầu từ lá già phía dưới gốc.",
+    "signs": [
+      "Vết bệnh hình tròn hoặc bầu dục màu nâu sẫm, bên trong nổi rõ các vòng tròn đồng tâm như bia bắn.",
+      "Quanh vết bệnh có quầng vàng rõ rệt; bệnh thường xuất hiện trước ở các tầng lá già sát mặt đất.",
+      "Khi bệnh nặng, nhiều đốm liên kết làm lá úa vàng, khô cháy và rụng sớm từ gốc lên ngọn."
+    ],
+    "treatment_mechanical": "Tỉa bỏ sạch lá già, lá bệnh ở tầng dưới (cách mặt đất 20–30 cm) để tạo độ thông thoáng và tránh bào tử nấm từ đất bắn lên.",
+    "treatment_biological": "Phủ màng phủ nông nghiệp hoặc rơm rạ quanh gốc; bón phân cân đối, tăng cường Kali và Canxi giúp thành tế bào lá cứng cáp hơn.",
+    "treatment_chemical": "Phun phòng trị sớm bằng thuốc trừ nấm phổ rộng như Azoxystrobin, Difenoconazole, Chlorothalonil hoặc Mancozeb luân phiên 7–10 ngày/lần khi thời tiết nóng ẩm.",
+    "prevention_specific": "Thu gom triệt để tàn dư cây sau thu hoạch, luân canh với cây họ Đậu/Hành và tránh để cây suy yếu thiếu dinh dưỡng giai đoạn nuôi quả."
+  },
+  "Tomato_Late_blight": {
+    "vi_name": "Bệnh mốc sương (Sương mai)",
+    "common_name": "Bệnh sương mai / Cháy lá muộn cà chua",
+    "scientific_name": "Phytophthora infestans",
+    "category": "Nấm",
+    "severity": "Rất cao",
+    "short_desc": "Vết bệnh lớn màu xanh xám đến nâu đen lan rất nhanh khi trời ẩm mát, có lớp mốc trắng mặt dưới.",
+    "signs": [
+      "Vết bệnh mảng lớn, hình dạng bất định, ban đầu màu xanh xám sũng nước rồi chuyển nhanh sang nâu đen.",
+      "Sáng sớm hoặc khi độ ẩm cao, mặt dưới phiến lá xuất hiện lớp nấm mốc trắng mịn như sương.",
+      "Bệnh bùng phát cực nhanh trong thời tiết mát ẩm, có thể làm héo rũ cả cành và thối quả chỉ sau vài ngày."
+    ],
+    "treatment_mechanical": "Nhổ bỏ hoặc cắt cách ly ngay lập tức các cành/cây nhiễm nặng; khơi thông rãnh thoát nước, tuyệt đối không để vườn úng ẩm kéo dài.",
+    "treatment_biological": "Ngưng bón đạm đơn khi bệnh đang phát triển; tăng thông gió nhà màng và hạn chế tối đa tưới nước vào buổi chiều tối.",
+    "treatment_chemical": "Phun ngay thuốc đặc trị nhóm nấm giả (Oomycetes) như Metalaxyl-M + Mancozeb, Dimethomorph, Cymoxanil hoặc Fluopicolide theo hướng dẫn kỹ thuật, phun kỹ cả hai mặt lá.",
+    "prevention_specific": "Không trồng cà chua gần ruộng khoai tây (chung nguồn bệnh), giữ mật độ trồng thoáng và chủ động phun phòng gốc đồng trước các đợt mưa kéo dài."
+  },
+  "Tomato_Leaf_Mold": {
+    "vi_name": "Bệnh mốc lá",
+    "common_name": "Bệnh mốc nhung / Mốc lá cà chua",
+    "scientific_name": "Passalora fulva (đồng danh Fulvia fulva)",
+    "category": "Nấm",
+    "severity": "Trung bình",
+    "short_desc": "Mặt trên lá vàng loang lổ không rõ viền, mặt dưới phủ lớp nấm mốc màu xanh ô-liu đến nâu tím.",
+    "signs": [
+      "Mặt trên lá xuất hiện các mảng màu xanh nhạt chuyển vàng tươi, ranh giới mờ không rõ nét.",
+      "Lật mặt dưới lá tại đúng vị trí vết vàng thấy lớp nấm mốc mịn như nhung màu xanh ô-liu đến nâu tím.",
+      "Thường gặp mạnh ở vườn trồng dày hoặc trong nhà kính, nhà màng có độ ẩm không khí trên 85%."
+    ],
+    "treatment_mechanical": "Tỉa nhánh phụ, cắt bỏ lá già tầng dưới để hạ ẩm độ trong tán lá; mở cửa thông gió hoặc chạy quạt đối lưu nếu trồng trong nhà màng.",
+    "treatment_biological": "Tưới nước vào sáng sớm để lá khô nhanh trước chiều tối; dùng chế phẩm nấm đối kháng hoặc tinh dầu sinh học khi bệnh mới chớm.",
+    "treatment_chemical": "Phun các hoạt chất trừ nấm chuyên trị như Difenoconazole, Azoxystrobin, Chlorothalonil hoặc gốc đồng, chú ý phun ngửa vòi vào mặt dưới lá.",
+    "prevention_specific": "Ưu tiên giống cà chua có gen kháng bệnh mốc lá (Cf), duy trì độ ẩm nhà màng dưới 80% và khử trùng khung giàn giữa các vụ."
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "vi_name": "Bệnh đốm lá Septoria",
+    "common_name": "Đốm trắng mắt ếch / Đốm lá Septoria",
+    "scientific_name": "Septoria lycopersici",
+    "category": "Nấm",
+    "severity": "Trung bình - Cao",
+    "short_desc": "Dày đặc các đốm tròn nhỏ 1–3 mm có tâm xám sáng và viền nâu sẫm, xuất hiện từ lá dưới.",
+    "signs": [
+      "Nhiều đốm tròn nhỏ đều nhau (đường kính 1–3 mm) phân bố dày đặc trên phiến lá.",
+      "Đặc trưng rõ nhất là tâm vết bệnh màu xám sáng/trắng đục bao quanh bởi viền nâu đậm, đôi khi thấy chấm đen li ti ở tâm.",
+      "Lá bệnh chuyển vàng nhanh và rụng hàng loạt từ dưới lên, khiến quả bị cháy nắng do mất tán che."
+    ],
+    "treatment_mechanical": "Ngắt bỏ các lá nhiễm nặng ở tầng gốc và thu gom lá rụng trên mặt luống để cắt nguồn bào tử tái nhiễm.",
+    "treatment_biological": "Che phủ mặt luống bằng màng phủ hoặc rơm sạch ngăn nước mưa bắn bào tử nấm từ đất lên lá; làm giàn cố định thân thẳng đứng.",
+    "treatment_chemical": "Phun luân phiên thuốc trừ nấm có hoạt chất Chlorothalonil, Mancozeb, Azoxystrobin hoặc chế phẩm gốc đồng định kỳ 7–10 ngày khi trời ẩm.",
+    "prevention_specific": "Dọn sạch cỏ dại họ Cà (như cà dại, lu lu đực) quanh bờ vườn vì đây là ký chủ phụ lưu giữ nấm qua vụ."
+  },
+  "Tomato_Spider_mites Two-spotted_spider_mite": {
+    "vi_name": "Nhện đỏ hai chấm gây hại",
+    "common_name": "Nhện đỏ hai chấm chích hút lá",
+    "scientific_name": "Tetranychus urticae",
+    "category": "Nhện hại",
+    "severity": "Trung bình",
+    "short_desc": "Lá lấm tấm dày đặc chấm vàng li ti như rắc bụi, khô xơ và có mạng tơ mỏng mặt dưới.",
+    "signs": [
+      "Mặt trên lá xuất hiện hàng loạt chấm nhỏ li ti màu vàng nhạt/trắng bạc do nhện chích hút nhựa.",
+      "Lá dần mất màu xanh, chuyển sang đồng xám, khô giòn và xoăn mép khi mật độ cao.",
+      "Quan sát kỹ mặt dưới lá thấy các chấm nhỏ di động và mạng tơ rất mảnh, phát triển mạnh khi trời nắng nóng khô hạn."
+    ],
+    "treatment_mechanical": "Dùng vòi nước áp lực vừa phun rửa kỹ mặt dưới lá vào buổi sáng để rửa trôi nhện và trứng, đồng thời tăng độ ẩm cục bộ.",
+    "treatment_biological": "Sử dụng dầu khoáng nông nghiệp, dầu Neem (Azadirachtin) hoặc bảo tồn thiên địch như nhện bắt mồi (Phytoseiulus persimilis).",
+    "treatment_chemical": "Khi mật độ bùng phát cao, phun luân phiên thuốc đặc trị nhện (Abamectin, Spiromesifen, Hexythiazox hoặc Diafenthiuron) hướng trực tiếp vào mặt dưới lá để tránh kháng thuốc.",
+    "prevention_specific": "Giữ ẩm đều cho vườn trong mùa khô nóng, dọn sạch cỏ dại ven luống và kiểm tra mặt dưới lá định kỳ 2 lần/tuần."
+  },
+  "Tomato_Target_Spot": {
+    "vi_name": "Bệnh đốm mắt cua (Target Spot)",
+    "common_name": "Bệnh đốm mắt cua / Đốm nâu Corynespora",
+    "scientific_name": "Corynespora cassiicola",
+    "category": "Nấm",
+    "severity": "Trung bình - Cao",
+    "short_desc": "Đốm nâu nhỏ lan rộng thành vết tròn có vòng mờ và quầng vàng, gây rụng lá sớm khi nóng ẩm.",
+    "signs": [
+      "Ban đầu là các chấm nâu nhỏ dạng đầu kim, sau lan rộng thành vết tròn màu nâu nhạt ở tâm và nâu sẫm ở viền.",
+      "Vết bệnh có thể tạo vòng mờ kèm quầng vàng nhạt xung quanh (khá giống đốm vòng nhưng tâm thường nhạt và mỏng hơn).",
+      "Bệnh phát triển mạnh ở nhiệt độ 24–32°C và ẩm độ cao, dễ gây rụng lá nhanh nếu không xử lý kịp."
+    ],
+    "treatment_mechanical": "Tỉa bỏ lá bị bệnh nặng và nhánh vô hiệu giúp tán cây thông thoáng, giảm thời gian đọng ẩm trên lá.",
+    "treatment_biological": "Bón phân cân đối N-P-K (tránh bón thừa đạm làm tán lá rậm rạp, mềm yếu); tưới gốc vào buổi sáng.",
+    "treatment_chemical": "Phun luân phiên thuốc trừ nấm hoạt chất Azoxystrobin, Pyraclostrobin, Fluxapyroxad hoặc Chlorothalonil theo khuyến cáo để ngăn nấm kháng thuốc.",
+    "prevention_specific": "Tiêu hủy tàn dư thân lá sau thu hoạch, khử trùng cọc giàn và luân canh với cây trồng khác họ."
+  },
+  "Tomato_Tomato_Yellow_Leaf_Curl_Virus": {
+    "vi_name": "Bệnh xoăn vàng lá do Virus (TYLCV)",
+    "common_name": "Bệnh xoăn vàng ngọn cà chua",
+    "scientific_name": "Tomato yellow leaf curl virus (Begomovirus)",
+    "category": "Virus",
+    "severity": "Rất cao",
+    "short_desc": "Lá non xoăn ngược lên trên, vàng mép, kích thước lá nhỏ lại và cây còi cọc khó đậu quả.",
+    "signs": [
+      "Các lá non ở đỉnh sinh trưởng nhỏ lại rõ rệt, phiến lá nhăn nheo và cuốn cong mép hướng lên trên như hình thìa.",
+      "Mép lá và vùng giữa các gân lá chuyển màu vàng sáng, trong khi gân lá vẫn còn xanh.",
+      "Cây sinh trưởng chậm, lùn đốt, rụng hoa nhiều và giảm mạnh năng suất; lây truyền chủ yếu qua bọ phấn trắng (Bemisia tabaci)."
+    ],
+    "treatment_mechanical": "Bệnh do virus chưa có thuốc hóa học đặc trị — cần nhổ bỏ sớm cây nhiễm nặng cho vào bao kín mang ra khỏi vườn để tránh bọ phấn trắng chích hút truyền sang cây khỏe.",
+    "treatment_biological": "Treo bẫy dính màu vàng quanh vườn (20–30 tấm/1.000 m²) để bắt bọ phấn trắng; dùng dầu khoáng hoặc chế phẩm sinh học xua đuổi côn trùng môi giới.",
+    "treatment_chemical": "Phun thuốc kiểm soát bọ phấn trắng (Imidacloprid, Dinotefuran, Pymetrozine hoặc Thiamethoxam luân phiên) kết hợp bổ sung phân bón lá vi lượng (Kẽm, Bo, Amino acid) giúp cây khỏe lướt bệnh.",
+    "prevention_specific": "Ưu tiên giống cà chua kháng TYLCV (mang gen Ty), che lưới chắn côn trùng ở giai đoạn vườn ươm và phủ màng bạc phản quang xua bọ phấn trắng."
+  },
+  "Tomato_Tomato_mosaic_virus": {
+    "vi_name": "Bệnh khảm lá do Virus (ToMV)",
+    "common_name": "Bệnh khảm lá cà chua",
+    "scientific_name": "Tomato mosaic virus (Tobamovirus)",
+    "category": "Virus",
+    "severity": "Cao",
+    "short_desc": "Phiến lá loang lổ mảng xanh đậm xen xanh nhạt/vàng dạng khảm, lá biến dạng thuôn hẹp.",
+    "signs": [
+      "Trên phiến lá xuất hiện các mảng màu xanh đậm xen kẽ mảng xanh nhạt hoặc vàng loang lổ (triệu chứng khảm đặc trưng).",
+      "Lá non có thể bị phồng rộp, cong vênh hoặc thuôn hẹp bất thường dạng lá dương xỉ.",
+      "Virus cực kỳ bền và lây lan rất mạnh qua tay người, kéo cắt tỉa, dụng cụ nông nghiệp và hạt giống nhiễm bệnh."
+    ],
+    "treatment_mechanical": "Loại bỏ ngay các cây bị khảm nặng; luôn thao tác chăm sóc ở khu vực cây khỏe trước, cây nghi bệnh sau cùng để tránh lây chéo.",
+    "treatment_biological": "Khử trùng kéo cắt tỉa, dao và rửa tay kỹ bằng xà phòng hoặc dung dịch sữa gầy / Trisodium Phosphate (TSP) trước khi chuyển sang cây khác.",
+    "treatment_chemical": "Không có thuốc diệt trực tiếp virus trong cây; tập trung tăng sức đề kháng bằng phân bón cân đối, rong biển/amino acid và không hút thuốc lá trong vườn cà chua (tránh lây virus khảm thuốc lá TMV).",
+    "prevention_specific": "Sử dụng hạt giống sạch bệnh có nguồn gốc rõ ràng (hoặc giống kháng gen Tm-2²), vệ sinh dụng cụ và cọc giàn sạch sẽ trước vụ mới."
+  },
+  "Tomato_healthy": {
+    "vi_name": "Lá cà chua khỏe mạnh",
+    "common_name": "Cây sinh trưởng bình thường, không nhiễm bệnh",
+    "scientific_name": "Solanum lycopersicum (Trạng thái khỏe mạnh)",
+    "category": "Khỏe mạnh",
+    "severity": "An toàn",
+    "short_desc": "Phiến lá xanh tươi đồng đều, phẳng phiu, không có đốm hoại tử, nấm mốc hay xoăn biến dạng.",
+    "signs": [
+      "Màu xanh diệp lục đồng đều trên toàn bộ phiến lá, gân lá nổi rõ tự nhiên.",
+      "Bề mặt cả hai mặt lá sạch sẽ, không có đốm nâu/đen, quầng vàng, lớp nấm mốc hay mạng tơ nhện.",
+      "Lá mở phẳng cân đối, không bị cuốn mép hay loang lổ dạng khảm."
+    ],
+    "treatment_mechanical": "Tiếp tục duy trì tỉa chồi nách và lá già sát gốc định kỳ để vườn luôn thông thoáng.",
+    "treatment_biological": "Duy trì chế độ tưới nước đều vào sáng sớm, bón phân hữu cơ hoai mục kết hợp Trichoderma để bảo vệ bộ rễ khỏe mạnh.",
+    "treatment_chemical": "Không cần sử dụng thuốc bảo vệ thực vật; chỉ cần thăm vườn đều đặn 2–3 ngày/lần để phát hiện sớm dấu hiệu bất thường.",
+    "prevention_specific": "Giữ vệ sinh đồng ruộng sạch cỏ dại, theo dõi dự báo thời tiết để chủ động che chắn hoặc tăng thoát nước trước các đợt mưa kéo dài."
+  }
+}
